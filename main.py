@@ -10,7 +10,7 @@ win.configure(bg="#072409")
 
 
 # label + button to select path of pic_______
-# 0-0
+# 0-0 (row,column -> quy ước cho các thông số tương ứng)
 label1 = Label(win,text="Chon file ( JPG ): ",font=("Times New Roman",13),bg="#072409",fg="white")
 label1.grid(row=0,column=0,padx=20,pady=10,sticky=W)
 #____
